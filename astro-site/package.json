@@ -34,7 +34,7 @@
     "@astrojs/sitemap": "^3.7.4",
     "@astrojs/svelte": "^9.1.1",
     "@resvg/resvg-js": "^2.6.2",
-    "astro": "^7.4.2",
+    "astro": "^7.4.7",
     "cookie": "^2.0.1",
     "hast-util-from-html": "2.0.3",
     "hast-util-to-html": "9.0.5",
