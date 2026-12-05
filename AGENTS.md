@@ -158,6 +158,13 @@ The old rule was right about precision and wrong to strip out the personality. K
 
 **Lead with what the thing IS.** For project posts especially: introduce it, make the reader want it, tell the story of building it, *then* get into the sharp technical or security details. Don't open a "here's a fun thing I built" post like a threat-model doc.
 
+- **Start with a consequence the reader can picture.** Show a choice, the mechanism that makes it matter, and who feels the effect. When the essay widens in scope, return to that concrete stake so the reader can see what changed.
+- **Give first person a job.** Use it for motives, judgments, and experiences the author can stand behind. Put the author’s reason for making the thing where it shapes the story. Describe what the thing does directly when another “I wanted” would only repeat the design.
+- **Let specific detail do the work.** Name the resource, limit, or decision that makes a trade-off real. Use a short sentence where a point needs room to land. Give cause and effect a longer sentence when they belong together. Cut the sentence that explains a consequence the reader has just seen.
+- **Follow convenience into dependence.** When people come to rely on a system, show what they gain and what they would have to give up to refuse it. Name who can change the terms, who benefits, and who bears the cost. Ground those choices in an ordinary detail, such as who has to finish the job after someone pulls the kill switch.
+
+Use the [blog research workflow](docs/blog-research.md) for evidence, review, and scoped line edits.
+
 **Still prohibited:** exclamation-mark enthusiasm, memes/references that will date, quirk that obscures the technical point, TED-talk uplift, three-item parallelism as a crutch, "it's not X, it's Y" as a reflex.
 
 **Em-dashes:** allowed for a genuine parenthetical aside, banned for manufactured drama. If the dash is doing comic timing or clarifying an aside, fine. If it's there to sound profound, cut it.
