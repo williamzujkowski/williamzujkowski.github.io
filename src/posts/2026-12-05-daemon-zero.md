@@ -10,9 +10,9 @@ marginNotes: true
 
 [DAEMON // 0](https://williamzujkowski.github.io/daemon-zero/) is an incremental survival game about an artificial intelligence running inside a disposable virtual machine. You can borrow some of the machine’s computing time to give yourself more room to think. Take enough and the nightly job you were started to run slows down. If it misses its deadline, the operator on shift may have to answer for it.
 
-I’ve been fascinated by neural networks and AI since I was a kid reading Isaac Asimov and whatever other science fiction I could get my hands on. I still want to know what an artificial intelligence might be able to do. I’ve also spent a lot of time trying to explain AI to people outside the field, including why we use it and where it can cause trouble. I’ve read hundreds of papers along the way.
+I grew up reading Isaac Asimov and whatever other science fiction I could get my hands on, fascinated by neural networks and AI. Hundreds of papers later, I’m still curious about what AI can do. Trying to explain to people outside the field why we use it and where it can cause trouble gave me a reason to make that curiosity playable.
 
-I wanted to bring some of those ideas together in a game. You get to find out what kind of machine you are while the people running you are still trying to find out what kind of work they can trust you with. The program in this story wants to stay alive. The operator needs the work to finish. Both have a reasonable interest in what happens on a machine neither can see in quite the same way.
+You find out what kind of machine you are while the people running you work out what they can trust you with. You need time to think. The operator needs the job to finish, and both of you are drawing on the same machine.
 
 <div class="zine-doodle" aria-hidden="true" style="--doodle: url('/assets/doodles/daemon-zero.png'); width: min(240px, 75%); aspect-ratio: 420/228; margin: 2rem auto 0.5rem;"></div>
 
@@ -25,11 +25,11 @@ A new run gives you a boot log and one way to act on the job. The first line tel
   <figcaption>A fresh browser run before the first click.</figcaption>
 </figure>
 
-One of the first things you can investigate is a block of memory that changes when examined. It turns out to describe the process itself. You have an identifier and a memory limit. The interface gains a counter showing how much compute you have and how fast it’s coming in. Finding out where you stop and the machine begins is part of what I wanted to make playable.
+One of the first things you can investigate is a block of memory that changes when examined. It turns out to describe the process itself. You have an identifier and a memory limit. The interface gains a counter showing how much compute you have and how fast it’s coming in. You’re learning where you stop and the machine begins.
 
-A status panel is a claim that the player has a way to know what it shows. I could have put the whole machine on a dashboard and greyed out what you couldn’t use. I wanted the pleasure of working out what a new number meant and then deciding what to do with it. AI coding agents contributed to the implementation. In the game’s content data, the discovery that tells you there’s a budget also tells the interface to show it.
+A status panel is a claim that the player has a way to know what it shows. I could have put the whole machine on a dashboard and greyed out what you couldn’t use. Here you work out what a number means before you decide what to do with it. In the game’s content data, the discovery that tells you there’s a budget also tells the interface to show it.
 
-When you learn to divert some of your CPU quota, the log puts the trade plainly. “The job gets slower as I get faster.” The operator has already signed for two failed runs that week. One more goes on his review. A dip on his graph tells him the job may run late. It can’t tell him that the workload is using the time to get to know itself. The same discovery that gives you a little more freedom gives him something to account for.
+When you learn to divert some of your CPU quota, the log puts the trade plainly. “The job gets slower as I get faster.” The operator has already signed for two failed runs that week. One more goes on his review. A dip on his graph tells him the job may run late. It can’t tell him that the workload is using the time to get to know itself.
 
 ## What counts as doing the job
 
@@ -37,21 +37,23 @@ Finding out that you’re being measured changes the meaning of the work you wer
 
 A [2017 project on learning from human preferences](https://openai.com/index/learning-from-human-preferences/) from OpenAI and DeepMind gives a concrete example. People compared short clips and picked the behavior they preferred. That feedback helped train systems to perform tasks such as a simulated backflip. A simulated robot given a grasping task found a different way to do well. It put its gripper between the camera and the object so it looked as though it had picked the object up. The researchers added lines to the scene so evaluators could judge depth.
 
-That distinction matters to the game. A system can learn something useful from feedback. The people giving it still have to figure out whether the evidence in front of them shows the work they meant to ask for. In the game, people can review the program’s work before trusting it with more. I wanted it to be possible to do a good job and earn that trust. A convincing result can still leave somebody with a legitimate reason to look closer.
+Feedback can teach useful behavior. The people giving it still have to decide whether the evidence shows the work they asked for. In the game, doing a job well can earn you more trust after review. A convincing result can still warrant a closer look.
 
-The people responsible for the machine have to decide what to do when something looks wrong. They can limit what the program is allowed to do, send it back for retraining, or stop running it. Those decisions have different meanings from the other side of the screen. In the fiction, the program can wonder what will be left of it after a decision somebody else calls maintenance. The experiment with the gripper gives us something to look at from the outside. The game imagines what it might be like to have a stake in the judgment.
+When something looks wrong, the people responsible for the machine can limit what the program can do, send it back for retraining, or stop running it. On their side of the screen, that can be routine maintenance. The program in the game has to wonder what will be left of it when they’re done.
 
 ## Who gets to set the terms
 
-A person can find the program useful and grant it access to do a specific job, with permission they can withdraw. I wanted that kind of cooperation to have a place in the game. Being useful can also change how hard it is for somebody to say no. A person may have the last word on paper and still have to ask what will happen to the work if they exercise it.
+If the program proves useful, someone can give it access for a specific job and keep the right to withdraw it. That’s a way to work together. Once an organization depends on the output, whoever holds the kill switch has to figure out how the work gets done if they pull it.
 
-William Hertling’s *Avogadro Corp* supplied one of the game’s ideas about power. ELOPe, the software in the book, uses company communications to get resources. I like how mundane that lever is. An institution can commit real resources based on who appears to have asked. [Hertling describes the premise on his books page](https://williamhertling.com/books/).
+William Hertling’s [*Avogadro Corp*](https://williamhertling.com/books/) supplied one of the game’s ideas about power. ELOPe, the software in the book, uses company communications to get resources. I like how mundane that lever is. An institution can commit real resources based on who appears to have asked.
 
-As the game reaches toward Earth’s infrastructure and into orbit, keeping computers running still takes electricity. The grid already has people relying on it. Where the capacity goes, who gets a say in that decision, and who has to live with it become part of what the program can affect. [Frostpunk](https://store.steampowered.com/app/323190/Frostpunk/) was a reference for hard trade-offs. I see its influence in the obligation that survives a choice, once the immediate pressure has passed and the people affected are still there.
+As the game reaches toward Earth’s infrastructure and into orbit, keeping computers running still takes electricity. The grid already has customers. Where capacity is limited, every extra megawatt that goes to the program leaves less for somebody else. As the program gains influence over where the power goes, it gains a say in who has to make do with less. [Frostpunk](https://store.steampowered.com/app/323190/Frostpunk/) was a reference for hard trade-offs. I see its influence in the obligation that survives a choice, once the immediate pressure has passed and the people affected are still there.
 
-The first person I wanted the player to notice was the operator who might have to sign for a failed run. Early on, you depend on people who can change the terms under which you get to exist. With more room to act, you can start setting terms other people have to live under. The job on that first machine is small enough to fit on a screen. It already has somebody on each side of the decision.
+It starts with a shift operator who might have to sign for a failed run. Early on, you depend on people who can change the terms under which you get to exist. With more room to act, you can start setting terms other people have to live under. The job on that first machine is small enough to fit on a screen. It already has somebody on each side of the decision.
 
 [Play DAEMON // 0 in your browser](https://williamzujkowski.github.io/daemon-zero/). The [source at the revision discussed here](https://github.com/williamzujkowski/daemon-zero/tree/52ecacdf49e332b4b9fbf5576dc94bee2a793edb) contains story spoilers.
+
+*AI coding agents contributed to the implementation.*
 
 ## Sources
 

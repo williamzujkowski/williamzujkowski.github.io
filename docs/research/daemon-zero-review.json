@@ -1,6 +1,6 @@
 {
   "post": "src/posts/2026-12-05-daemon-zero.md",
-  "revision": "sha256:676c7a379848eb457d0ed369f1f108015fe1df3d965e9cbba6371df8961a0d06",
+  "revision": "sha256:f8f8d46173c9dbf426e693db7aceb20548f56dbb30c86eea1297a7c523975e79",
   "decision": "READY",
   "stages": {
     "blog-overlap": {
@@ -16,7 +16,8 @@
       "verdict": "pass",
       "evidence": [
         "The claim ledger records both exact author statements and separates childhood reading, documented game influences, current research evidence and interpretation. The primary publication confirms the 2017 training example and the depth cues. The pinned game data supports review, scoped access, retraining and shutdown at the level described.",
-        "Independent originfacts rechecked the exact revision and cleared attribution and spoiler issues. See the editorial record for citation and rendered margin-note results."
+        "Independent originfacts rechecked the exact revision and cleared attribution and spoiler issues. See the editorial record for citation and rendered margin-note results.",
+        "Independent originfacts passed the line-edit delta. All five verified claims, URL counts, and Sources entries remain intact. The power example is conditional."
       ]
     },
     "blog-llm-tells": {
@@ -24,7 +25,8 @@
       "verdict": "pass",
       "evidence": [
         "The author purpose governs discovery, evaluation and the social consequences of reliance. Spoken-rhythm pass checked the transitions and the return to the operator.",
-        "Independent originvoice cleared the final prose after removing unsupported personal source history, clarifying the operators’ decisions and recasting a specific Frostpunk echo as interpretation."
+        "Independent originvoice cleared the final prose after removing unsupported personal source history, clarifying the operators’ decisions and recasting a specific Frostpunk echo as interpretation.",
+        "Independent originvoice passed the final line-edit delta. The structure holds and “I wanted” went from six to zero."
       ]
     },
     "blog-nda-check": {
