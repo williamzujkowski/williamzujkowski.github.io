@@ -1,0 +1,62 @@
+{
+  "post": "src/posts/2026-12-05-daemon-zero.md",
+  "revision": "sha256:eb21e449b75aef6bf6d9e7eae33c4a4c60253d1d560e8a93836ab5b38c4baced",
+  "decision": "READY",
+  "stages": {
+    "blog-overlap": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Searched the full local Markdown archive including drafts and future entries for DAEMON // 0, incremental games, named influences, game design, virtual machines and AI ethics.",
+        "Weak overlap with 2026-04-12-multiboxing-everquest-linux-deterministic-wine-prefixes (eligible at the December 5 cutoff), about Linux client/window orchestration. Weak overlap with 2024-04-11-ethics-large-language-models (eligible), about accountability for real-world model deployment. Neither addresses an authored resource cost in the opening of DAEMON // 0. No internal cross-link needed."
+      ]
+    },
+    "blog-factcheck": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "See daemon-zero-editorial.md for seven line-linked groups of claims, direct primary-source checks, and the independent facts review/recheck.",
+        "marginNotes: true with four Sources entries. Targeted verifier returned zero flags. One production note adds publisher and release year, with full Sources list in the article and both feeds."
+      ]
+    },
+    "blog-llm-tells": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Spoken-rhythm editorial pass on final article; compared repository voice guidance and four samples. The short sentences at lines 19–25 build from the game quote to the separate position of the operator. The longer dashboard passage changes the pace through a concrete alternative.",
+        "Independent voice recheck cleared the revised article after compressing the interface setup, replacing inferred motives and sharpening the power-grid example. Optional paragraph split retained as author polish."
+      ]
+    },
+    "blog-nda-check": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Read frontmatter, body, images, alt, caption, Sources and linked provenance in context. Nightly job, operator and machine are fictional; first-person material covers design intent and literary interpretation. No employer, customer, workplace incident, government system or homelab claim."
+      ]
+    },
+    "blog-argument-shape": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Opening at line 11 establishes the game and who can pay for the extra compute. Lines 19–25 ground the human cost, lines 29–40 explain why information is earned, and lines 52–56 widen the obligation before returning to the same operator.",
+        "The familiar emergent-AI premise earns its space through the specific budget bargain and the difference in information between the two perspectives. The draft invites a reader to try the opening without prescribing a moral verdict or route."
+      ]
+    },
+    "blog-visuals": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Two visuals inspected: masked original terminal/scissors doodle and a factual screenshot of a fresh deployed opening. Verified mask dimensions, alpha, file size, alt, contrast in actual themes, and fixed image dimensions. No diagram, chart or hero field.",
+        "Six phone/desktop renders across light, dark and Nord dark. Doodle visible, initial screen readable, no overflow, no article axe violations. See daemon-zero-rendered-assets.webp and render notes."
+      ]
+    },
+    "blog-artifact-check": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "No published code examples, gists, CLI, APIs or configuration claims. Inspected the one versioned code link and its local pinned source; live game HTTP 200 and successful Pages deployment SHA match the source revision.",
+        "Inspected generated and captured image files end to end. Provenance and processing are in daemon-zero-editorial.md."
+      ]
+    }
+  }
+}
