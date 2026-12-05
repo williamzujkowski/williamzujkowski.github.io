@@ -17,12 +17,23 @@ project post, check that the opening explains what the project is and why a read
 would want it before introducing detailed constraints. Preserve honest first-person
 experience, purposeful sentence variation, and humor that improves the observation.
 
+Trace the opening example through the piece. Check whether the author's purpose
+shapes the argument, whether the stakes follow from a stated mechanism, and
+whether the ending gives the reader a reason to reconsider the opening. For
+line edits, keep the existing structure wherever it still works.
+
 Locate filler, corporate hedging, academic transitions, repetitive paragraph
 templates, manufactured drama, stock contrast formulas, overused three-item
 parallelism, and multiple closing summaries. Cite the exact sentence and explain
 what becomes clearer if changed. Review em dashes by function: a useful aside is
 different from a dramatic reveal. Distinguish structural bold labels from scattered
 emphasis. Do not replace precise technical nouns merely to increase vocabulary.
+
+Read key passages aloud or make a deliberate pass for spoken rhythm. Check for
+runs of similar sentences, repeated intent phrases such as “I wanted,” and a
+sentence that restates a point the example just made. Keep first person where
+it carries an attributable experience or judgment. Where it only announces the
+design, see if naming the action and its consequence makes the passage clearer.
 
 Assess passive constructions when they conceal the actor or make an instruction
 unclear. A passive sentence with a useful focus can stay. Exclude code, quoted

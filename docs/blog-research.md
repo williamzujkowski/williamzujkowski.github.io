@@ -127,13 +127,23 @@ Maintain a compact claim ledger in the research note:
 
 | Proposed claim | Kind | Evidence and locator | Scope/caveat | Status |
 | --- | --- | --- | --- | --- |
-| Exact sentence or intended conclusion | source finding / our observation / inference / hypothesis | Versioned URL + section/table, or raw artifact + computation | Dataset, assumptions, uncertainty | verified / partial / unsupported |
+| Exact sentence or intended conclusion | author testimony / documented behavior / source finding / our observation / interpretation / hypothesis | Author note, versioned URL + section/table, or raw artifact + computation | Dataset, assumptions, uncertainty | verified / partial / unsupported |
 
 Distinguish source findings from our results throughout the draft. Recompute
 arithmetic from raw inputs, report denominators and baseline, and retain negative
 results. Never invent homelab anecdotes, measurements, citations, paper IDs or
-author participation. First person requires actual author-supplied or recorded
-experience. Use current publication dates; never backdate to match a source window.
+author participation. Ground personal motivations and recollections in the
+author’s own account. Preserve the exact wording in the research record when a
+paraphrase risks changing the meaning. Credit confirmed influences where they
+explain a design choice. Label research added during drafting as supporting
+evidence and keep the claim within the study’s actual setup and results. For
+fiction or simulation, distinguish what the work depicts, what we observed, and
+what the author takes from it. The [DAEMON // 0 editorial record](research/daemon-zero-editorial.md)
+shows how one essay used those distinctions to connect game mechanics, author
+intent, and a real research example.
+
+Use current publication dates. Record the source window separately and never
+backdate a post to match it.
 Keep `draft: true` until the post has completed review. For an authorized scheduled
 post, use `draft: false` and the intended future `date: YYYY-MM-DD`; the filename
 date must match. `tests/unit/editorial-calendar.test.mjs` fails when two scheduled
@@ -194,6 +204,18 @@ Details are in the factcheck skill.
 Fix supported findings and rerun affected reviews. Run repository checks
 appropriate to changed content/code, render new visuals at mobile/desktop sizes
 and in light/dark themes, and verify feed readability when visual markup changes.
+
+Set the scope of a revision before editing. During a structural revision, read
+the whole draft for the path from the opening example to the conclusion. For
+a line edit, compare the before and after versions to verify factual scope,
+citations, URLs, frontmatter, and visual markup where those are meant to stay
+fixed. When independent review is warranted, give readers the same revision and
+distinct questions, such as voice and structure or evidence and interpretation.
+Record the revision reviewed, the findings, and what changed. Recheck edits
+that affect those findings and carry forward evidence whose scope still holds.
+Check the rendered page or feed when an edit can change how a citation, figure,
+or link appears.
+
 Keep factual/editorial judgment in Layer 1; leave routine link health to Layer 4.
 Publish or merge only within existing authorization and after required checks and
 resolved substantive findings. Record remaining limitations and link evidence in
