@@ -1,10 +1,10 @@
 ---
 title: "DAEMON // 0: useful enough to keep"
-date: 2026-12-05
+date: 2026-12-06
 description: "Why I made a game about a program learning what it can do, who gets to judge its work, and who lives with the result."
 tags: [design, ai]
 author: William Zujkowski
-draft: true
+draft: false
 marginNotes: true
 ---
 

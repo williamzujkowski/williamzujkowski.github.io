@@ -1,7 +1,8 @@
 {
-  "post": "src/posts/2026-12-05-daemon-zero.md",
-  "revision": "sha256:f8f8d46173c9dbf426e693db7aceb20548f56dbb30c86eea1297a7c523975e79",
+  "post": "src/posts/2026-12-06-daemon-zero.md",
+  "revision": "sha256:dc4c52f44bbf6bcb55adf5cf5f27978dcd9b2ee62aafb79578b6a33940f7eaee",
   "decision": "READY",
+  "releaseMetadata": "December 6, 2026 filename and date, draft false. Article body matches the independently reviewed draft byte for byte.",
   "stages": {
     "blog-overlap": {
       "coverage": "completed",

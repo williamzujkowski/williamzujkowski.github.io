@@ -3,7 +3,7 @@ from urllib.parse import SplitResult, urljoin, urlsplit
 
 DEFAULT_SITE = "https://williamzujkowski.github.io"
 # Project Pages share our origin but have independent deployment artifacts.
-EXTERNAL_PROJECT_PREFIXES = ("/remarque/",)
+EXTERNAL_PROJECT_PREFIXES = ("/remarque/", "/daemon-zero/")
 
 
 def origin(url: str) -> tuple[str, str | None, int | None]:
