@@ -1,0 +1,65 @@
+{
+  "post": "src/posts/2026-12-06-daemon-zero.md",
+  "revision": "sha256:dc4c52f44bbf6bcb55adf5cf5f27978dcd9b2ee62aafb79578b6a33940f7eaee",
+  "decision": "READY",
+  "releaseMetadata": "December 6, 2026 filename and date, draft false. Article body matches the independently reviewed draft byte for byte.",
+  "stages": {
+    "blog-overlap": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Searched the full local Markdown archive including drafts and future entries for DAEMON // 0, incremental games, named influences, game design, virtual machines and AI ethics.",
+        "Weak overlap with 2026-04-12-multiboxing-everquest-linux-deterministic-wine-prefixes (eligible at the December 5 cutoff), about Linux client/window orchestration. Weak overlap with 2024-04-11-ethics-large-language-models (eligible), about accountability for real-world model deployment. Neither addresses an authored resource cost in the opening of DAEMON // 0. No internal cross-link needed."
+      ]
+    },
+    "blog-factcheck": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "The claim ledger records both exact author statements and separates childhood reading, documented game influences, current research evidence and interpretation. The primary publication confirms the 2017 training example and the depth cues. The pinned game data supports review, scoped access, retraining and shutdown at the level described.",
+        "Independent originfacts rechecked the exact revision and cleared attribution and spoiler issues. See the editorial record for citation and rendered margin-note results.",
+        "Independent originfacts passed the line-edit delta. All five verified claims, URL counts, and Sources entries remain intact. The power example is conditional."
+      ]
+    },
+    "blog-llm-tells": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "The author purpose governs discovery, evaluation and the social consequences of reliance. Spoken-rhythm pass checked the transitions and the return to the operator.",
+        "Independent originvoice cleared the final prose after removing unsupported personal source history, clarifying the operators’ decisions and recasting a specific Frostpunk echo as interpretation.",
+        "Independent originvoice passed the final line-edit delta. The structure holds and “I wanted” went from six to zero."
+      ]
+    },
+    "blog-nda-check": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Read frontmatter, body, images, alt, caption, Sources and linked provenance in context. Nightly job, operator and machine are fictional; first-person material covers design intent and literary interpretation. No employer, customer, workplace incident, government system or homelab claim. The supplied explanation and reading history disclose no employer, project engagement or private event. The additional personal details are limited to author-supplied reading and interests. The study is public and the operator is fictional."
+      ]
+    },
+    "blog-argument-shape": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Lines 11–15 link the shared machine to the author’s childhood reading and explanatory work. Lines 21–32 make discovery playable and bring back the operator. Lines 36–42 connect conditional survival to a concrete evaluation example. Lines 46–52 move from revocable permission to reliance and return to the person who signs for the run.",
+        "The familiar emergent-AI premise earns its space through the specific budget bargain and the difference in information between the two perspectives. The draft invites a reader to try the opening without prescribing a moral verdict or route."
+      ]
+    },
+    "blog-visuals": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "Two visuals inspected: masked original terminal/scissors doodle and a factual screenshot of a fresh deployed opening. Verified mask dimensions, alpha, file size, alt, contrast in actual themes, and fixed image dimensions. No diagram, chart or hero field.",
+        "Six phone/desktop renders across light, dark and Nord dark. Doodle visible, initial screen readable, no overflow, no article axe violations. See daemon-zero-rendered-assets.webp and render notes."
+      ]
+    },
+    "blog-artifact-check": {
+      "coverage": "completed",
+      "verdict": "pass",
+      "evidence": [
+        "No published code examples, gists, CLI, APIs or configuration claims. Inspected the one versioned code link and its local pinned source; live game HTTP 200 and successful Pages deployment SHA match the source revision.",
+        "Inspected generated and captured image files end to end. Provenance and processing are in daemon-zero-editorial.md."
+      ]
+    }
+  }
+}
