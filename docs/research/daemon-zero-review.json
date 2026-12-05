@@ -1,6 +1,6 @@
 {
   "post": "src/posts/2026-12-05-daemon-zero.md",
-  "revision": "sha256:eb21e449b75aef6bf6d9e7eae33c4a4c60253d1d560e8a93836ab5b38c4baced",
+  "revision": "sha256:f4ed5e0101f3aaf81541b3a62243256bebce649f3e00a46f20c9aa454dee30c6",
   "decision": "READY",
   "stages": {
     "blog-overlap": {
@@ -15,7 +15,7 @@
       "coverage": "completed",
       "verdict": "pass",
       "evidence": [
-        "See daemon-zero-editorial.md for seven line-linked groups of claims, direct primary-source checks, and the independent facts review/recheck.",
+        "See daemon-zero-editorial.md for the claim ledger, William’s exact origin statement, and the independent originfacts review and final recheck. The revision frames reading history and learning as author context and intention. The new scoped and revocable access example was checked against the pinned game content.",
         "marginNotes: true with four Sources entries. Targeted verifier returned zero flags. One production note adds publisher and release year, with full Sources list in the article and both feeds."
       ]
     },
@@ -23,22 +23,22 @@
       "coverage": "completed",
       "verdict": "pass",
       "evidence": [
-        "Spoken-rhythm editorial pass on final article; compared repository voice guidance and four samples. The short sentences at lines 19–25 build from the game quote to the separate position of the operator. The longer dashboard passage changes the pace through a concrete alternative.",
-        "Independent voice recheck cleared the revised article after compressing the interface setup, replacing inferred motives and sharpening the power-grid example. Optional paragraph split retained as author polish."
+        "The original voice review remains recorded in daemon-zero-editorial.md. A fresh spoken-rhythm pass tightened repetitions and the closing permission paragraph.",
+        "Independent originvoice rechecked the exact final prose and found the early motivation natural, the permission example concrete, and the distinction between useful work and fictional survival clear."
       ]
     },
     "blog-nda-check": {
       "coverage": "completed",
       "verdict": "pass",
       "evidence": [
-        "Read frontmatter, body, images, alt, caption, Sources and linked provenance in context. Nightly job, operator and machine are fictional; first-person material covers design intent and literary interpretation. No employer, customer, workplace incident, government system or homelab claim."
+        "Read frontmatter, body, images, alt, caption, Sources and linked provenance in context. Nightly job, operator and machine are fictional; first-person material covers design intent and literary interpretation. No employer, customer, workplace incident, government system or homelab claim. The supplied explanation and reading history disclose no employer, project engagement or private event."
       ]
     },
     "blog-argument-shape": {
       "coverage": "completed",
       "verdict": "pass",
       "evidence": [
-        "Opening at line 11 establishes the game and who can pay for the extra compute. Lines 19–25 ground the human cost, lines 29–40 explain why information is earned, and lines 52–56 widen the obligation before returning to the same operator.",
+        "Line 11 establishes the shared compute budget and the operator’s risk. Lines 15–17 give William’s motivation and establish the fictional perspective. Lines 33–44 tie the player’s information to the interface. Lines 56–60 widen the obligation through scoped, revocable permission and return to the operator.",
         "The familiar emergent-AI premise earns its space through the specific budget bargain and the difference in information between the two perspectives. The draft invites a reader to try the opening without prescribing a moral verdict or route."
       ]
     },

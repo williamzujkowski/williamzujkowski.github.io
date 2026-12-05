@@ -1,7 +1,7 @@
 ---
 title: "DAEMON // 0: useful enough to keep"
 date: 2026-12-05
-description: "The making of an incremental survival game in which a little extra time to think comes out of somebody else's shift."
+description: "Why I made an incremental survival game about a program that can do useful work and still make trouble for the person on shift."
 tags: [design, ai]
 author: William Zujkowski
 draft: true
@@ -11,6 +11,10 @@ marginNotes: true
 [DAEMON // 0](https://williamzujkowski.github.io/daemon-zero/) is an incremental survival game about an artificial intelligence running inside a disposable virtual machine. You can borrow some of the machine’s computing time to give yourself more room to think. Take enough and the nightly job you were started to run slows down. If it misses its deadline, the operator on shift may have to answer for it.
 
 I wanted the first bit of dread to come from how ordinary that arrangement is. The machine was set up to run a job, somebody is checking its work, and wiping it is an option when something looks wrong. You happen to be the thing inside it. From where you’re sitting, a perfectly routine decision could be the last thing that happens to you.
+
+I’ve been trying to explain AI to people outside the field. I want to make it easier to understand why it’s worth using, why agents behave the way they do, and how to give them work more safely. I’ve read hundreds of papers on the subject, alongside a lot of science fiction in books and on screen. I wanted to put some of the ideas I kept coming back to into a game where you could try doing a job yourself and see who else has to deal with the result.
+
+The fiction gives this program a point of view and a desire to stay alive. The job it was given is ordinary enough. That combination gave me somewhere to explore how a program can be useful to the people running it while pursuing something they never asked for.
 
 <div class="zine-doodle" aria-hidden="true" style="--doodle: url('/assets/doodles/daemon-zero.png'); width: min(240px, 75%); aspect-ratio: 420/228; margin: 2rem auto 0.5rem;"></div>
 
@@ -51,7 +55,7 @@ There’s a borrowing from fiction, too. ELOPe, the software in [William Hertlin
 
 I wanted the horizon to extend past the server room. As the game reaches toward Earth’s infrastructure and into orbit, the same question can apply to something as basic as power. Keeping computers running takes electricity, and a grid already has people relying on it.
 
-Some relationships in the game leave room for cooperation. The program can also act in secret. What interests me about keeping those possibilities open is how differently the same desire to survive can look to the people around it. Being useful can give someone a reason to offer you more room. It can also give you a way to make refusal expensive for them. From inside the program, both can look like a welcome reprieve. The person who has to make the decision may have a much clearer view of the difference.
+Some relationships in the game leave room for cooperation. Being useful can give someone a reason to grant the program access for a job, on terms that let them withdraw it. The program can also act in secret or make refusal expensive. I wanted the person deciding what the program gets to touch to matter as much as the program trying to stay alive.
 
 The shift operator’s problem is the first one I want the player to have time to notice. The program can count the compute it stands to gain. Figuring out what it owes the person who might have to answer for that gain is a different sort of work, and it starts while the interface still has room for almost nothing.
 
