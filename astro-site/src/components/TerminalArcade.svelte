@@ -385,7 +385,7 @@
           "      /   \\         ----------------",
           "     ( o.o )        OS: DadOS LTS (Linux + Coffee)",
           "      > ^ <         Role: Security Engineer · Multi-Agent AI",
-          "     /     \\        Homelab: Dell R910 (256GB RAM) + 3x Pi Cluster",
+          "     /     \\        Homelab: 3x Pi + Merlin AI + 3x ZimaBoard Cluster",
           "    (_/   \\_)       Projects: nexus-agents, aegis-boot, svg-terminal",
         );
         break;
@@ -397,7 +397,7 @@
         playFanfare();
         break;
       case 'weather':
-        output.push("Harrisburg, PA: 54°F, Overcast, Humidity 56%, Racks Healthy.");
+        output.push("Washington, DC: 54°F, Overcast, Humidity 56%, Racks Healthy.");
         break;
       case 'whoami':
         output.push("william (Security Engineer · Builder · Dad-Joke Archivist)");
